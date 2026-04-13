@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋, I'm Ujjwal
 
-<!--
-**enth-ujjwal/enth-ujjwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 Computer Science Engineering student  
+- 💻 Focused on backend development and problem solving  
+- 📚 Consistently improving core programming skills  
+- ⚡ Building discipline and consistency  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- 🐍 Python  
+- ☕ Java  
+- 🌐 JavaScript  
+- 🗄️ MySQL / PostgreSQL  
+- 📊 NumPy, Pandas, Matplotlib  
+- ⚙️ Backend (Node.js, Express)  
+
+---
+
+## 📈 GitHub Stats
+
+![Ujjwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=enth-ujjwal&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=enth-ujjwal)
+
+---
