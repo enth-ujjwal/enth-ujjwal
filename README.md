@@ -19,11 +19,3 @@
 - ⚙️ Backend (Node.js, Express)  
 
 ---
-
-## 📈 GitHub Stats
-
-![Ujjwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=enth-ujjwal&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=enth-ujjwal)
-
----
